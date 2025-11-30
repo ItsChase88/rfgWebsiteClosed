@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <title>Refresh Gaming</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #080C15 0%, #0a1020 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            max-width: 700px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        .logo {
+            width: 125px;
+            height: 125px;
+            margin: 0 auto 30px;
+            animation: float 3s ease-in-out infinite;
+            user-select: none;
+        }
+
+        .logo img {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 0 20px rgba(0, 168, 235, 0.5));
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            color: #00A8EB;
+            text-shadow: 0 0 30px rgba(0, 168, 235, 0.3);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        .divider {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #00A8EB, transparent);
+            margin: 30px auto;
+        }
+
+        .discord-link {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .discord-link a {
+            color: #00A8EB;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-shadow: 0 0 10px rgba(0, 168, 235, 0.3);
+        }
+
+        .discord-link a:hover {
+            color: #33b9f5;
+            text-shadow: 0 0 20px rgba(0, 168, 235, 0.6);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #a0aec0;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 20px rgba(0, 168, 235, 0.3);
+            }
+            to {
+                text-shadow: 0 0 30px rgba(0, 168, 235, 0.6);
+            }
+        }
+
+        .background-decoration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.1;
+        }
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            border: 2px solid #00A8EB;
+        }
+
+        .circle1 {
+            width: 300px;
+            height: 300px;
+            top: -100px;
+            right: -100px;
+            animation: rotate 20s linear infinite;
+        }
+
+        .circle2 {
+            width: 200px;
+            height: 200px;
+            bottom: -50px;
+            left: -50px;
+            animation: rotate 15s linear infinite reverse;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-decoration">
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+    </div>
+
+    <div class="container">
+        <div class="logo">
+            <img src="rfg.png" alt="Refresh Gaming Logo" draggable="false">
+        </div>
+        
+        <h1>Refresh Gaming has shut down</h1>
+        
+        <div class="divider"></div>
+        
+        <div class="discord-link">
+            Feel free to still join the <a href="https://discord.gg/h6bJNqKGvf" target="_blank" rel="noopener noreferrer">Discord</a>
+        </div>
+        
+        <p>The servers were shut down primarily because game updates negatively impacted community game modes like Surf, causing a decline in player interest. This lack of sustained interest, combined with the owners' inability to dedicate sufficient time and energy due to full-time jobs, made proper maintenance impossible, forcing the decision to close.</p>
+    </div>
+</body>
+</html>
